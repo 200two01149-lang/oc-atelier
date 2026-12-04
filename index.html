@@ -1,1 +1,174 @@
 
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OC Atelier | 나만의 자캐 홈페이지</title>
+<style>
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: #100d12;
+  color: #f1e8df;
+  font-family: Georgia, serif;
+}
+header {
+  padding: 25px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #493443;
+}
+.logo {
+  color: #d5b17c;
+  letter-spacing: 4px;
+  font-size: 23px;
+}
+nav a {
+  color: #ddd0d0;
+  text-decoration: none;
+  margin-left: 20px;
+  font-size: 12px;
+}
+.hero {
+  min-height: 600px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 60px 20px;
+  background: radial-gradient(ellipse, #422536, #100d12 70%);
+}
+.hero small {
+  color: #d5b17c;
+  letter-spacing: 5px;
+}
+h1 {
+  font-size: clamp(48px, 9vw, 90px);
+  letter-spacing: 8px;
+  margin: 25px 0;
+}
+.hero p {
+  color: #c6b5bb;
+  line-height: 2;
+}
+.btn {
+  display: inline-block;
+  margin-top: 25px;
+  padding: 15px 35px;
+  border: 1px solid #c5a477;
+  color: #d5b17c;
+  text-decoration: none;
+  letter-spacing: 2px;
+  transition: .3s;
+}
+.btn:hover {
+  background: #c5a477;
+  color: #100d12;
+}
+section {
+  padding: 80px 20px;
+  text-align: center;
+}
+h2 {
+  color: #d5b17c;
+  font-size: 35px;
+  letter-spacing: 4px;
+}
+.subtitle {
+  color: #998892;
+  font-size: 12px;
+  letter-spacing: 3px;
+}
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+  gap: 20px;
+  max-width: 900px;
+  margin: 45px auto 0;
+}
+.card {
+  padding: 40px 20px;
+  border: 1px solid #493443;
+  background: #1b151e;
+}
+.card h3 {
+  color: #d5b17c;
+}
+.card p {
+  color: #b9aab0;
+  font-size: 13px;
+  line-height: 1.8;
+}
+footer {
+  padding: 35px;
+  text-align: center;
+  border-top: 1px solid #493443;
+  color: #998892;
+  font-size: 12px;
+}
+@media(max-width:600px) {
+  header { flex-direction: column; gap: 20px; }
+  nav a { margin: 0 7px; }
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">OC ATELIER</div>
+  <nav>
+    <a href="#home">HOME</a>
+    <a href="#service">SERVICE</a>
+    <a href="#order">ORDER</a>
+  </nav>
+</header>
+
+<div class="hero" id="home">
+  <small>YOUR CHARACTER, YOUR OWN WORLD</small>
+  <h1>OC ATELIER</h1>
+  <p>
+    당신의 소중한 캐릭터를 위한<br>
+    단 하나뿐인 홈페이지를 제작합니다.
+  </p>
+  <a href="#service" class="btn">EXPLORE MORE</a>
+</div>
+
+<section id="service">
+  <h2>OUR SERVICE</h2>
+  <p class="subtitle">A LITTLE WORLD MADE FOR YOU</p>
+
+  <div class="cards">
+    <div class="card">
+      <h3>PROFILE</h3>
+      <p>캐릭터의 이름, 나이, 성격과<br>다양한 설정을 소개합니다.</p>
+    </div>
+    <div class="card">
+      <h3>GALLERY</h3>
+      <p>소중한 캐릭터 일러스트를<br>아름답게 전시합니다.</p>
+    </div>
+    <div class="card">
+      <h3>RELATION</h3>
+      <p>캐릭터 사이의 관계와<br>이야기를 기록합니다.</p>
+    </div>
+  </div>
+</section>
+
+<section id="order">
+  <h2>COMMISSION</h2>
+  <p class="subtitle">MAKE YOUR OWN WEBSITE</p>
+  <p>나만의 특별한 자캐 홈페이지를 만들어 보세요.</p>
+  <a href="mailto:your-email@example.com" class="btn">
+    CONTACT US
+  </a>
+</section>
+
+<footer>
+  OC ATELIER © 2026<br><br>
+  YOUR CHARACTER, YOUR WORLD.
+</footer>
+
+</body>
+</html>
