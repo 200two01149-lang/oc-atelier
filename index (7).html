@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+
+<html lang="ko">
+<head>
+<!-- 최초 설정: 아래 두 값만 변경하세요. 비밀번호는 절대 여기에 입력하지 마세요. -->
+<script>const ARCANA_CONFIG = {url: "https://zgueyrfxbmipwbmwbdci.supabase.co", key: "sb_publishable_-3c6dwCBzZp6gXlcN61r-w_y_jw3b4Q"};</script>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="#ffffff" name="theme-color"/>
+<title>ARCANA. — The Unwritten World</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Serif+KR:wght@400;500;600;700&family=Noto+Sans+KR:wght@300;400;500;600;700&display=swap');
+:root{--ink:#171717;--paper:#fff;--muted:#777;--line:#e7e7e7;--soft:#f6f6f6;--serif:'Noto Serif KR',serif;--sans:'DM Sans','Noto Sans KR',sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:92px}body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans)}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 48px));margin:auto}
+header{min-height:78px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:24px;position:sticky;top:0;background:#ffffffed;backdrop-filter:blur(10px);z-index:10}
+.logo{font-size:17px;font-weight:700;letter-spacing:.22em;white-space:nowrap}.logo small{display:block;font-size:8px;color:var(--muted);font-weight:400;letter-spacing:.28em;margin-top:4px}
+nav{display:flex;gap:20px;flex-wrap:wrap}nav a{font-size:10px;letter-spacing:.12em;color:#555}nav a:hover{text-decoration:underline;text-underline-offset:6px}
+.hero{min-height:550px;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:60px;padding:70px 0}
+.kicker{font-size:10px;letter-spacing:.25em;color:#888;text-transform:uppercase}.hero h1{font-size:clamp(48px,7vw,86px);line-height:.98;letter-spacing:-.075em;margin:24px 0;font-weight:600}
+.hero p,.intro{max-width:490px;color:#666;font-size:13px;line-height:2.1}.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:30px}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 21px;border:1px solid #171717;font-size:10px;letter-spacing:.12em;transition:.2s}.btn.dark{background:#171717;color:#fff}.btn:hover{background:#ddd;color:#111;border-color:#ddd}
+.hero-art{height:410px;background:#f3f3f3;position:relative;display:grid;place-items:center;overflow:hidden}
+.hero-art:before,.hero-art:after{content:"";position:absolute;width:250px;height:320px;border:1px solid #bbb;transform:rotate(9deg)}.hero-art:after{width:210px;height:280px;transform:rotate(-9deg);border-color:#aaa}
+.sig{position:relative;z-index:1;text-align:center}.sig b{font-family:Georgia,serif;font-size:clamp(80px,11vw,130px);font-weight:400;letter-spacing:-.14em}.sig span{display:block;font-size:9px;letter-spacing:.3em;color:#666;margin-top:12px}
+section{padding:82px 0;border-top:1px solid var(--line)}.section-head{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:34px}.section-head h2{font-size:38px;letter-spacing:-.06em;margin:8px 0 0}.section-head>p{font-size:10px;letter-spacing:.14em;color:#888}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}.tile{border:1px solid var(--line);padding:26px;min-height:190px;transition:.2s}.tile:hover{background:#171717;color:#fff}.tile .num{font-size:10px;color:#888;letter-spacing:.15em}.tile h3{font-size:19px;margin:30px 0 9px}.tile p{font-size:11px;line-height:1.9;color:#777}.tile:hover p{color:#ccc}
+.notice-list{border-top:1px solid var(--line)}.notice{display:grid;grid-template-columns:90px 1fr auto;gap:20px;align-items:center;padding:20px 4px;border-bottom:1px solid var(--line)}.notice .tag{font-size:9px;letter-spacing:.12em;color:#777}.notice b{font-size:13px;font-weight:500}.notice time{font-size:10px;color:#999}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.character{border:1px solid var(--line);display:block;transition:.2s}.character:hover{transform:translateY(-3px);box-shadow:0 10px 28px #0000000b}.portrait{height:230px;background:linear-gradient(145deg,#f7f7f7,#e9e9e9);display:grid;place-items:center;position:relative;overflow:hidden}.portrait:before{content:"";width:125px;height:165px;border:1px solid #bbb;transform:rotate(8deg);position:absolute}.portrait:after{content:"";width:105px;height:145px;border:1px solid #aaa;transform:rotate(-8deg);position:absolute}.portrait span{z-index:1;font:64px Georgia,serif;color:#555}.char-info{padding:18px}.char-info small{font-size:9px;letter-spacing:.15em;color:#888}.char-info h3{font:500 20px var(--serif);margin:9px 0}.char-info p{font-size:11px;color:#777;margin:0;line-height:1.8}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:start}.quote{background:var(--soft);padding:35px;text-align:center}.quote blockquote{font:20px/1.9 var(--serif);margin:10px auto;max-width:600px}.quote small{font-size:9px;letter-spacing:.2em;color:#888}
+.timeline{border-left:1px solid #ccc;margin-left:8px;padding-left:26px}.event{position:relative;padding:0 0 25px}.event:before{content:"";position:absolute;left:-31px;top:5px;width:9px;height:9px;background:#171717;border-radius:50%}.event time{font-size:9px;letter-spacing:.15em;color:#888}.event h3{font-size:15px;margin:7px 0}.event p{font-size:11px;line-height:1.9;color:#777;margin:0}
+.page-hero{padding:78px 0 55px}.page-hero h1{font-size:clamp(45px,7vw,76px);letter-spacing:-.07em;margin:14px 0}.page-hero p{max-width:600px;color:#777;font-size:13px;line-height:2}
+.detail-meta{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid var(--line);margin:18px 0}.detail-meta div{padding:14px;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}.detail-meta div:nth-child(3n){border-right:0}.detail-meta div:nth-last-child(-n+3){border-bottom:0}.detail-meta small{display:block;color:#999;font-size:9px;letter-spacing:.14em;margin-bottom:8px}.detail-meta b{font-size:12px;font-weight:500}
+.prose{max-width:760px;font:14px/2.2 var(--serif);color:#555}.prose h2{font:600 22px var(--sans);color:#171717;margin-top:35px}
+.archive-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.archive-item{border:1px solid var(--line);padding:23px}.archive-item small{font-size:9px;letter-spacing:.15em;color:#999}.archive-item h3{font-size:16px;margin:12px 0}.archive-item p{font-size:11px;line-height:1.9;color:#777;margin:0}
+.char-detail{padding:35px 0;border-top:1px solid var(--line);scroll-margin-top:100px}.char-detail h3{font:500 25px var(--serif);margin:8px 0}.char-detail .detail-meta{margin:18px 0}.char-detail p{font-size:12px;line-height:2;color:#666;max-width:760px}
+footer{border-top:1px solid var(--line);padding:27px 0;display:flex;justify-content:space-between;gap:15px;color:#888;font-size:9px;letter-spacing:.12em}
+@media(max-width:760px){.wrap{width:calc(100% - 32px)}header{padding:14px 0;align-items:flex-start;flex-direction:column}.logo small{display:inline;margin-left:8px}nav{gap:13px}.hero-art{height:300px;grid-row:1}.hero-art:before{width:200px;height:250px}.hero-art:after{width:170px;height:220px}.grid3,.cards{grid-template-columns:1fr 1fr}.section-head{display:block}.section-head h2{font-size:32px}.section-head>p{margin-top:12px}.split{grid-template-columns:1fr}.notice{grid-template-columns:65px 1fr;gap:10px}.notice time{display:none}.detail-meta{grid-template-columns:1fr 1fr}.detail-meta div:nth-child(3n){border-right:1px solid var(--line)}.detail-meta div:nth-child(2n){border-right:0}.detail-meta div:nth-last-child(-n+3){border-bottom:1px solid var(--line)}.detail-meta div:nth-last-child(-n+2){border-bottom:0}.archive-grid{grid-template-columns:1fr}footer{flex-direction:column}}
+@media(max-width:440px){.grid3,.cards{grid-template-columns:1fr}.hero h1{font-size:53px}}
+.notice-status{padding:22px 4px;color:#777;font-size:12px;border-bottom:1px solid var(--line)}
+.notice-row{display:grid;grid-template-columns:100px 1fr auto;gap:18px;align-items:center;padding:20px 4px;border-bottom:1px solid var(--line)}
+.notice-row .notice-tag{font-size:9px;letter-spacing:.13em;color:#777}
+.notice-row .notice-title{font-size:14px;font-weight:500;cursor:pointer;background:none;border:0;text-align:left;padding:0;color:var(--ink)}
+.notice-row .notice-title:hover{text-decoration:underline;text-underline-offset:4px}
+.notice-row time{font-size:10px;color:#999}
+.notice-row .pin{font-size:9px;border:1px solid #bbb;padding:4px 7px;margin-right:7px;letter-spacing:.08em}
+.notice-admin-actions{display:flex;gap:6px}
+.notice-admin-actions button,.text-button{background:none;border:1px solid var(--line);padding:7px 10px;font-size:10px;cursor:pointer}
+.notice-admin-actions button:hover,.text-button:hover{background:#eee}
+.notice-detail{border:1px solid var(--line);padding:28px;margin-top:24px}
+.notice-detail h3{font-size:22px;margin:12px 0 20px}
+.notice-detail .body{font-size:13px;line-height:2.1;color:#555;white-space:pre-wrap;overflow-wrap:anywhere}
+.notice-detail .detail-top{display:flex;justify-content:space-between;gap:12px;align-items:center;color:#888;font-size:10px}
+.admin-entry{display:flex;align-items:center;gap:14px;margin-top:25px}.admin-entry span,.form-hint{font-size:10px;color:#999}
+.admin-panel{margin-top:25px;padding:28px;border:1px solid var(--line);background:#fafafa}
+.admin-panel-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:24px}
+.admin-panel-head h2{font-size:25px;margin:8px 0}
+#notice-form label,.login-box label{display:block;font-size:11px;margin:15px 0 7px;color:#555}
+#notice-form input:not([type=checkbox]),#notice-form select,#notice-form textarea,.login-box input{width:100%;border:1px solid #ddd;background:white;padding:12px;font:12px var(--sans);border-radius:0;color:#171717}
+#notice-form textarea{resize:vertical;line-height:1.8}
+.form-row{display:grid;grid-template-columns:1fr auto;gap:20px;align-items:end}
+.check-label{display:flex!important;align-items:center;gap:8px;padding:12px 0}
+.login-layer{position:fixed;inset:0;background:#0008;z-index:30;display:grid;place-items:center;padding:18px}
+.login-box{position:relative;background:#fff;width:min(420px,100%);padding:35px}
+.login-box h2{font-size:32px;margin:12px 0}
+.login-box p{font-size:12px;color:#777;line-height:1.8;margin-bottom:22px}
+.login-box .btn{width:100%;margin-top:22px;cursor:pointer}
+.login-close{position:absolute;right:16px;top:12px;border:0;background:none;font-size:25px;cursor:pointer}
+.login-error{color:#a22;font-size:11px;margin-top:12px;line-height:1.7}
+[hidden]{display:none!important}
+@media(max-width:760px){.notice-row{grid-template-columns:70px 1fr;gap:10px}.notice-row time{grid-column:2}.notice-admin-actions{grid-column:2}.form-row{grid-template-columns:1fr}.admin-panel{padding:18px}.notice-detail{padding:18px}}
+
+
+.vn{width:min(650px,94vw);border:1px solid #aaa;padding:24px;background:white;color:#171717}.vn::backdrop{background:#0009}.vn[open]{animation:appear .35s ease-out}.vn .portrait{height:230px}.vn p{white-space:pre-wrap;line-height:1.9}.vn.closing{animation:vanish .35s forwards}@keyframes appear{from{opacity:0;transform:translateY(35px)}to{opacity:1;transform:none}}@keyframes vanish{to{opacity:0;transform:translateY(25px)}}.contact-form input,.contact-form textarea{display:block;width:100%;padding:12px;border:1px solid #ddd;margin:8px 0 16px;font:inherit}.contact-form{max-width:700px}.ticket{border:1px solid #ddd;padding:20px;margin:12px 0;white-space:pre-wrap;overflow-wrap:anywhere}.ticket textarea{width:100%;min-height:90px}.btn{cursor:pointer;background:white} .btn.dark{background:#171717} @media(prefers-reduced-motion:reduce){.vn[open],.vn.closing{animation:none}}
+[data-cms],#vn-details{white-space:pre-wrap}.portrait img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0;z-index:2}#cms-panel input,#cms-panel textarea,#cms-panel select{display:block;width:100%;padding:12px;border:1px solid #ddd;background:white;font:inherit;margin:8px 0 16px}#cms-panel label{font-size:12px}#cms-panel textarea{min-height:100px}#cms-panel button{cursor:pointer;margin:4px}#cms-panel details{border-top:1px solid #ddd;padding:20px 0}#cms-panel summary{cursor:pointer;font-weight:bold} 
+.notice-row{grid-template-columns:1fr auto}.notice-detail{margin:0 0 15px}.vn{position:fixed;inset:auto 0 18px;margin:auto;z-index:50;width:min(650px,94vw);background:transparent;border:0;padding:0;overflow:visible;max-height:85vh}.vn[open]{animation:appear .8s ease-out}.vn.closing{animation:vanish .8s forwards}.vn .portrait{height:min(48vh,420px);background:transparent}.vn .portrait:before,.vn .portrait:after{display:none}.vn .portrait img{width:100%;height:100%;object-fit:contain}.vn h2,.vn p,.vn #vn-details{background:white;margin:0;padding:14px 22px;border:1px solid #ddd}.vn button{background:white}.vn #vn-details{max-height:22vh;overflow:auto;white-space:pre-wrap}.extra-form{display:grid;gap:12px;max-width:650px;margin:20px 0}.extra-form input,.extra-form textarea,.extra-form select{display:block;width:100%;padding:12px;border:1px solid #ddd;font:inherit}.extra-card{border:1px solid #ddd;padding:20px;margin:12px 0;white-space:pre-wrap}.relation-line{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.relation-line b{border:1px solid #ddd;padding:10px}.relation-line span{flex:1;text-align:center;border-bottom:1px solid #aaa}.extra-form label{font-size:12px} @media(prefers-reduced-motion:reduce){.vn[open],.vn.closing{animation:none}}
+.vn-head{display:flex;align-items:center;background:white;border:1px solid #ddd;gap:6px;padding:8px}.vn-head h2{flex:1;border:0;padding:8px}.vn-head .btn{white-space:nowrap;padding:9px}.network{width:100%;height:auto;border:1px solid #ddd}.application-image{max-width:240px;max-height:260px;object-fit:contain;display:block;margin:12px 0} .network{background:#fafafa;border:1px solid #eee;max-height:780px}.network-legend{display:flex;justify-content:center;gap:22px;flex-wrap:wrap;padding:20px;font-size:12px}.network-legend span{display:flex;align-items:center;gap:8px}.network-legend i{width:26px;height:4px;border-radius:4px}.portrait img{max-width:100%;max-height:100%;object-fit:contain}
+.vn{isolation:isolate}.vn .portrait{transition:opacity .45s ease,transform .45s ease}.vn.profile-open .portrait{opacity:.45}.vn #vn-details{position:absolute;bottom:100%;left:0;right:0;max-height:min(40vh,360px);overflow:auto;z-index:4;box-shadow:0 -8px 30px #0000000d;overflow-wrap:anywhere;animation:profileRise .45s ease both}.vn .vn-head{position:relative;z-index:5}.vn #vn-details{bottom:var(--profile-bottom,100%);width:100%}.vn.profile-open #vn-details{bottom:var(--profile-bottom)}.vn #vn-details[hidden]{display:none!important}@keyframes profileRise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:translateY(0)}}.vn.profile-open .portrait{height:min(48vh,420px)}.profile-preview{width:100%;max-width:220px;height:180px;object-fit:contain;background:#f5f5f5;border:1px solid #ddd}.character-edit-link{display:block;width:100%;border:0;border-top:1px solid #ddd;background:#fafafa;padding:10px;cursor:pointer;font:11px var(--sans)}.character-edit-link:hover{background:#eee}@media(prefers-reduced-motion:reduce){.vn #vn-details,.vn .portrait{animation:none;transition:none}}
+
+@media (max-width: 768px) {
+  .hero {grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:12px;min-height:auto;padding:35px 0;align-items:center;}
+  .hero > div {min-width:0;}
+  .hero h1 {font-size:clamp(20px,6.2vw,48px);}
+  .hero > img {width:100% !important;max-width:220px !important;height:auto;justify-self:center;}
+  .hero p {font-size:10px;}
+  .hero .actions {gap:6px;margin-top:16px;}
+  .hero .actions .btn {padding:8px 10px;font-size:9px;}
+  #characters .cards {grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;}
+  #characters .cards > * {min-width:0;}
+  #characters .cards .portrait {height:auto;aspect-ratio:3/4;}
+  #characters .cards .char-info {padding:12px;overflow-wrap:anywhere;}
+  #characters .cards .char-info h3 {font-size:16px;}
+}
+</style>
+<style>
+#full-profile{position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:none;margin:0;border:0;padding:20px;background:transparent;box-sizing:border-box;overflow:auto;z-index:99999}#full-profile[open]{display:flex;align-items:center;justify-content:center}#full-profile::backdrop{background:rgba(0,0,0,.72)}.full-profile-inner{position:relative;display:flex;flex-direction:column;align-items:center;gap:12px;max-width:100%;max-height:100%;animation:profileRise .65s cubic-bezier(.2,.75,.2,1) both}.full-profile-inner img{display:block;max-width:min(900px,90vw);max-height:78dvh;object-fit:contain}.full-profile-inner button{align-self:flex-end;background:white;color:#111}.full-profile-inner p{color:white;white-space:pre-wrap;overflow:auto;max-width:650px}@keyframes profileRise{from{opacity:0;transform:translateY(100px)}to{opacity:1;transform:translateY(0)}}@media(prefers-reduced-motion:reduce){.full-profile-inner{animation:none}}
+</style></head>
+<body>
+<header class="wrap">
+<a class="logo" href="#home">ARCANA.<small data-cms="text_0">THE UNWRITTEN WORLD</small></a>
+<nav>
+<a data-cms="text_1" href="#home">홈</a><a data-cms="text_2" href="#notice">공지</a><a data-cms="text_3" href="#characters">등록 인물</a><a data-cms="text_4" href="#story">세계관</a><a data-cms="text_7" href="#contact">문의</a><a data-cms="text_8" href="#notice" id="admin-nav">관리자</a>
+<a href="#application">캐릭터 신청</a><a href="#relation">관계도</a><a href="#schedule">일정</a><a href="staff.html" id="staff-app-nav" hidden>관리진 전용 페이지</a></nav>
+</header>
+<main>
+<div class="hero wrap" id="home">
+<div><div class="kicker" data-cms="text_9">인외물 / 극시리2232 / 13^</div><h1 data-cms="text_10">THE WORLD<br/>PROJECT<br/>MARS.</h1>
+<p data-cms="text_11">지구에서 살아남는 것이 아니라, 지구를 버리는 것이 인류의 마지막 희망이란</p>
+<div class="actions"><a class="btn dark" data-cms="text_12" href="#characters">인물 기록 열람</a><a class="btn" data-cms="text_13" href="#notice">참여 안내 보기</a></div></div>
+<img src="./logo.png" alt="ARCANA LOGO"
+style="width:220px; max-width:90%; height:auto; object-fit:contain;">
+</div>
+<section id="notice"><div class="wrap">
+<div class="page-hero"><div class="kicker" data-cms="text_15">01 / NOTICE &amp; ANNOUNCEMENT</div><h1 data-cms="text_16">Notice.</h1><p data-cms="text_17">ARCANA 커뮤니티의 공식 안내와 소식을 확인할 수 있습니다. 공지는 모든 방문자에게 공개됩니다.</p></div>
+<div class="section-head"><div><div class="kicker" data-cms="text_18">LATEST / ANNOUNCEMENTS</div><h2 data-cms="text_19">전체 공지</h2></div><p data-cms="text_20" id="notice-count">LOADING...</p></div>
+<div class="notice-status" id="notice-status" role="status">공지사항을 불러오는 중입니다.</div>
+<div class="notice-list" id="notice-list"></div>
+<div class="notice-detail" hidden="" id="notice-detail"></div>
+<div class="admin-entry"><button class="btn" id="admin-login-open" type="button">관리자 로그인</button><span id="admin-state">관리자 전용 관리 메뉴</span></div>
+<div class="admin-panel" hidden="" id="admin-panel">
+<div class="admin-panel-head"><div><div class="kicker">ADMINISTRATOR</div><h2 id="editor-heading">새 공지 작성</h2></div><button class="text-button" id="admin-logout" type="button">로그아웃</button></div>
+<form id="notice-form">
+<input id="notice-id" type="hidden"/>
+<label for="notice-title">공지 제목</label>
+<input id="notice-title" maxlength="160" placeholder="공지 제목을 입력해 주세요" required=""/>
+<div class="form-row">
+<div><label for="notice-category">공지 유형</label><select id="notice-category"><option>NOTICE</option><option>IMPORTANT</option><option>UPDATE</option><option>EVENT</option></select></div>
+<label class="check-label"><input id="notice-pinned" type="checkbox"/> 상단 고정</label>
+</div>
+<label for="notice-content">공지 내용</label>
+<textarea id="notice-content" placeholder="공지 내용을 입력해 주세요." required="" rows="9"></textarea>
+<div class="actions"><button class="btn dark" id="notice-submit" type="submit">공지 등록</button><button class="btn" id="notice-cancel" type="button">작성 취소</button></div>
+<p class="form-hint">등록한 공지는 모든 방문자에게 공유됩니다.</p>
+</form>
+</div>
+<div class="login-layer" hidden="" id="login-layer">
+<form class="login-box" id="login-form">
+<button aria-label="닫기" class="login-close" id="login-close" type="button">×</button>
+<div class="kicker">AUTHORIZED PERSONNEL ONLY</div><h2>Admin Login.</h2>
+<p>관리자 계정 비밀번호를 입력하세요.</p>
+
+<label for="admin-password">비밀번호</label><input autocomplete="current-password" id="admin-password" required="" type="password"/>
+<button class="btn dark" type="submit">로그인</button>
+<div class="login-error" id="login-error" role="alert"></div>
+</form>
+</div>
+</div></section>
+<section id="characters"><div class="wrap">
+<div class="page-hero"><div class="kicker" data-cms="text_21">02 / CHARACTER DATABASE</div><h1 data-cms="text_22">Character.</h1><p data-cms="text_23">해당 캐릭터는 관리진캐릭터_ 캐릭터 카드를 누르면 캐릭터 대화와 개별 프로필이 나타납니다.</p></div>
+<div class="section-head"><div><div class="kicker" data-cms="text_24">INDEX / 001—004</div><h2 data-cms="text_25">등록 인물</h2></div><p data-cms="text_26">PERSONAL RECORDS</p></div>
+<div class="cards">
+<a class="character" href="#seira"><div class="portrait"><span>Ⅰ</span></div><div class="char-info"><small>NO. 001 / Captain</small><h3>세이라</h3><p>현장팀 / 차분하고 신중한 성격</p></div></a>
+<a class="character" href="#azrael"><div class="portrait"><span>Ⅱ</span></div><div class="char-info"><small>NO. 002 / UNKNOWN</small><h3>Azrael</h3><p>무소속 · 세계인 / 행방불명 기록</p></div></a>
+<a class="character" href="#ajin"><div class="portrait"><span>Ⅲ</span></div><div class="char-info"><small>NO. 003 / UNKNOWN</small><h3>정아진</h3><p>현장팀 / 발랄하고 착한 성격</p></div></a>
+<a class="character" href="#lucivia"><div class="portrait"><span>Ⅳ</span></div><div class="char-info"><small>NO. 004 / UNKNOWN</small><h3>루시비아</h3><p>연구팀 / 추가 조사 필요</p></div></a>
+</div>
+</div></section>
+<section id="story"><div class="wrap">
+<div class="page-hero"><div class="kicker" data-cms="text_27">03 / WORLD &amp; NARRATIVE</div><h1 data-cms="text_28">Story.</h1><p data-cms="text_29">지구를 버린자</p></div>
+<div class="section-head"><div><div class="kicker" data-cms="text_30">WORLD SETTING</div><h2 data-cms="text_31">세계관 개요</h2></div><p data-cms="text_32">THE WORLD PROJECT : MARS</p></div>
+<div class="prose"><p data-cms="text_33">어느날, 전 세계에서 원인을 알 수 없는 괴현상이 발생했다. <br/> 하늘에 정체불명의 균열이 생기고, 지표면 곳곳에서 검은 안개가 퍼져나왔다. <br/> 그날 이후 일부 인간과 동물, 식물은 기존의 생물학적 형태를 벗어나기 시작했다.<br/> 사람들은 그들을 [세계인] 이라 부르기 시작했다 <br/>
+세게인이 출현한 지역에서는 중력, 온도, 식생 그리고 시간의 흐름까지 이상해지는 현상이 발생했고, 도시들은 빠르게 붕괴했다. <br/> 정부와 군대가 무너진 뒤 살아남은 인류는 마지막으로 하나 계획을 세운다. <br/><br/> 화성 이주 프로젝트 __ PROJECT: MARS <br/><br/> 지구를 되살리는 것은 불가능하다. 그렇다면 <br/><br/><br/> 인류가 지구를 떠나면 된다. 문제는 화성에는 인간이 숨 쉴 수 있는 대기가 없다는 것. <br/> 따라서 연구소는 세계인에게서 발견되는 특수한 생체물질을 이용해 [인공호흡제]를 개발하기 시작한다. </p><h2 data-cms="text_34">화성 이주 프로젝트</h2><p data-cms="text_35">인간의 마지막 구원이자 성공한다면 인간은 산소통없이 화성에서 생활할 수 있다. 실패한다면...</p></div>
+<div class="section-head" style="margin-top:55px"><div><div class="kicker" data-cms="text_36">CHRONICLE</div><h2 data-cms="text_37">주요 사건 기록</h2></div><p data-cms="text_38">THE TIMELINE</p></div>
+<div class="timeline"><div class="event"><time data-cms="text_39">UNKNOWN / 과거</time><h3 data-cms="text_40">최초의 균열</h3><p data-cms="text_41">세계 곳곳에서 설명할 수 없는 괴현상이 보고되기 시작했다.</p></div><div class="event"><time data-cms="text_42">YEAR 01</time><h3 data-cms="text_43">정부와 세계인</h3><p data-cms="text_44">정부와 군대가 마지막 인류를 위한 계획</p></div><div class="event"><time data-cms="text_45">YEAR 12 / 현재</time><h3 data-cms="text_46">PROJECT: MMANS</h3><p data-cms="text_47">인간호흡제 발명</p></div></div>
+</div></section>
+
+
+<section id="application"><div class="wrap"><div class="page-hero"><div class="kicker">PROJECT MARS / APPLICATION</div><h1 data-extra="application_title">Application.</h1><p data-extra="application_desc">캐릭터 신청서를 제출하고 개인 조회 코드로 심사 결과를 확인하세요.</p></div><div id="application-content"></div></div></section><section id="relation"><div class="wrap"><div class="page-hero"><div class="kicker">PROJECT MARS / RELATION</div><h1 data-extra="relation_title">Relation.</h1><p data-extra="relation_desc">등록된 캐릭터 사이의 관계 기록입니다.</p></div><div id="relation-content"></div></div></section><section id="schedule"><div class="wrap"><div class="page-hero"><div class="kicker">PROJECT MARS / SCHEDULE</div><h1 data-extra="schedule_title">Schedule.</h1><p data-extra="schedule_desc">커뮤니티 일정과 이벤트를 확인하세요.</p></div><div id="schedule-content"></div></div></section><section id="contact"><div class="wrap"><div class="page-hero"><div class="kicker" data-cms="text_90">06 / PRIVATE CONTACT</div><h1 data-cms="text_91">Contact.</h1><p data-cms="text_92">문의는 작성자와 관리진만 열람할 수 있습니다.</p></div><form class="contact-form" id="contact-form"><label>닉네임<input id="contact-name" maxlength="80" required=""/></label><label>문의 제목<input id="contact-title" maxlength="160" required=""/></label><label>문의 내용<textarea id="contact-body" maxlength="10000" required="" rows="6"></textarea></label><label>사진 첨부 (최대 1MB)<input id="contact-image" type="file" accept="image/png,image/jpeg,image/webp,image/gif"></label><button class="btn dark">문의 보내기</button></form><p id="contact-status" role="status"></p><div hidden="" id="receipt"><p>아래 조회 코드를 반드시 보관하세요. 코드가 없으면 다른 기기에서 답변을 확인할 수 없습니다.</p><input id="receipt-code" readonly="" style="width:100%"/></div><h2>내 문의 답변 조회</h2><form class="contact-form" id="lookup-form"><label>조회 코드<input autocomplete="off" id="lookup-code" required=""/></label><button class="btn">조회</button></form><div class="ticket" hidden="" id="lookup-result"></div><div hidden="" id="staff-inbox" style="display:none"><h2>관리진 문의함</h2><button class="btn" id="refresh-inbox">새로고침</button><div id="inbox-list"></div></div></div></section><section id="cms-panel" hidden><div class="wrap"><div class="kicker">ADMIN / CONTENT MANAGEMENT</div><h2>홈페이지 관리</h2><p id="cms-status" role="status"></p><details open><summary>캐릭터 추가 · 수정 · 삭제</summary><button class="btn" id="cms-new" type="button">+ 캐릭터 추가</button><select id="cms-character"></select><form id="cms-char-form"><label>이름<input name="name" required></label><label>번호 / 소속 표시<input name="tag"></label><label>카드 소개<input name="summary"></label><label>기본 기호<input name="symbol"></label><label>상세 프로필<textarea name="profile"></textarea></label><label>등장 대사<textarea name="line"></textarea></label><label>현재 프로필 사진</label><img id="cms-preview" class="profile-preview" alt="현재 프로필 사진" hidden><button class="btn" type="button" id="cms-clear-image">사진 제거</button><label>이미지 URL (선택)<input name="image" type="text"></label><label>또는 이미지 파일 업로드 (최대 5MB)<input id="cms-image" type="file" accept="image/png,image/jpeg,image/webp,image/gif"></label><label>별도 프로필 이미지 URL<input name="profile_image" type="text"></label><label>프로필 보기 전용 이미지 업로드 (최대 5MB)<input id="cms-profile-image" type="file" accept="image/png,image/jpeg,image/webp,image/gif"></label><button type="button" class="btn" id="cms-clear-profile">전용 이미지 제거</button><label>표시 순서<input name="position" type="number" value="0" required></label><button class="btn dark">저장</button><button class="btn" type="button" id="cms-delete">삭제</button></form></details><details><summary>홈페이지 글 수정</summary><form id="cms-text-form"><select id="cms-field"></select><textarea id="cms-value" rows="10"></textarea><button class="btn dark">글 저장</button></form></details></div></section></main><dialog class="vn" id="vn"><div class="portrait" id="vn-portrait"><span></span></div><div class="vn-head"><h2 id="vn-name"></h2><button class="btn" id="vn-profile">프로필 보기</button><button class="btn" id="vn-close">닫기</button></div><p aria-live="polite" id="vn-line"></p><div hidden="" id="vn-details"></div></dialog><dialog id="full-profile"><div class="full-profile-inner"><button type="button" class="btn" id="full-profile-close">닫기 ×</button><img id="full-profile-image" alt="캐릭터 프로필" hidden><p id="full-profile-fallback" hidden></p></div></dialog><template id="profile-seira"><article class="char-detail" id="seira"><div class="kicker">NO. 001 / MAGIC USER</div><h3>세이라</h3><div class="detail-meta"><div><small>TEAM</small><b>현장팀</b></div><div><small>TYPE</small><b>마법 사용자</b></div><div><small>STATUS</small><b>활동 중</b></div></div><p><b>성격</b> — 차분하고 신중한 성격.<br/><b>서사</b> — 캐릭터의 과거와 현재 목표를 이곳에 작성하세요.<br/><b>특이사항</b> — 능력의 발동 조건, 대가, 습관 등을 작성하세요.<br/><b>한마디</b> — “아직 밝혀지지 않은 기록이 많아.”</p></article></template><template id="profile-azrael"><article class="char-detail" id="azrael"><div class="kicker">NO. 002 / AWAKENED</div><h3>Azrael</h3><div class="detail-meta"><div><small>AFFILIATION</small><b>무소속 · 세계인</b></div><div><small>TYPE</small><b>각성자</b></div><div><small>STATUS</small><b>행방불명</b></div></div><p><b>성격</b> — 상세 정보 미등록.<br/><b>서사</b> — 세계관 속 행적과 개인 서사를 작성하세요.<br/><b>특이사항</b> — 확인된 능력 및 미확인 정보를 구분해 기록하세요.<br/><b>한마디</b> — “이곳에 어울리는 대사를 입력하세요.”</p></article></template><template id="profile-ajin"><article class="char-detail" id="ajin"><div class="kicker">NO. 003 / UNKNOWN</div><h3>정아진</h3><div class="detail-meta"><div><small>TEAM</small><b>현장팀</b></div><div><small>TYPE</small><b>미확인</b></div><div><small>STATUS</small><b>활동 중</b></div></div><p><b>성격</b> — 발랄하고 착한 성격.<br/><b>서사</b> — 캐릭터의 과거와 주요 사건을 작성하세요.<br/><b>특이사항</b> — 능력이나 행동에서 드러나는 특징을 작성하세요.<br/><b>한마디</b> — “안녕! 오늘은 무슨 일이 있을까?”</p></article></template><template id="profile-lucivia"><article class="char-detail" id="lucivia"><div class="kicker">NO. 004 / UNKNOWN</div><h3>루시비아</h3><div class="detail-meta"><div><small>TEAM</small><b>연구팀</b></div><div><small>TYPE</small><b>미확인</b></div><div><small>STATUS</small><b>조사 중</b></div></div><p><b>성격</b> — 상세 정보 미등록.<br/><b>서사</b> — 캐릭터의 배경과 연구 분야를 작성하세요.<br/><b>특이사항</b> — 추가 조사 필요.<br/><b>한마디</b> — “이곳에 캐릭터의 대사를 입력하세요.”</p></article></template>
+<footer class="wrap"><span data-cms="text_93">ARCANA. / FANTASY COMMUNITY</span><span data-cms="text_94">EVERY POWER HAS ITS PRICE.</span><span data-cms="text_95">© 2026</span></footer>
+<script>const vn=document.getElementById('vn');let timer,auto,closing,activeCharacter;function stop(){clearInterval(timer);clearTimeout(auto);clearTimeout(closing)}function dismiss(){stop();vn.classList.add('closing');closing=setTimeout(()=>{vn.close();vn.classList.remove('closing')},800)}window.arcanaCharacters=[{"id": "seira", "name": "세이라", "tag": "NO. 001 / Captain", "summary": "현장팀 / 차분하고 신중한 성격", "symbol": "Ⅰ", "profile": "NO. 001 / MAGIC USER\n세이라\nTEAM\n현장팀\nTYPE\n마법 사용자\nSTATUS\n활동 중\n성격\n— 차분하고 신중한 성격.\n서사\n— 캐릭터의 과거와 현재 목표를 이곳에 작성하세요.\n특이사항\n— 능력의 발동 조건, 대가, 습관 등을 작성하세요.\n한마디\n— “아직 밝혀지지 않은 기록이 많아.”", "line": "아직 밝혀지지 않은 기록이 많아.", "image": "", "position": 0}, {"id": "azrael", "name": "Azrael", "tag": "NO. 002 / UNKNOWN", "summary": "무소속 · 세계인 / 행방불명 기록", "symbol": "Ⅱ", "profile": "NO. 002 / AWAKENED\nAzrael\nAFFILIATION\n무소속 · 세계인\nTYPE\n각성자\nSTATUS\n행방불명\n성격\n— 상세 정보 미등록.\n서사\n— 세계관 속 행적과 개인 서사를 작성하세요.\n특이사항\n— 확인된 능력 및 미확인 정보를 구분해 기록하세요.\n한마디\n— “이곳에 어울리는 대사를 입력하세요.”", "line": "...", "image": "", "position": 1}, {"id": "ajin", "name": "정아진", "tag": "NO. 003 / UNKNOWN", "summary": "현장팀 / 발랄하고 착한 성격", "symbol": "Ⅲ", "profile": "NO. 003 / UNKNOWN\n정아진\nTEAM\n현장팀\nTYPE\n미확인\nSTATUS\n활동 중\n성격\n— 발랄하고 착한 성격.\n서사\n— 캐릭터의 과거와 주요 사건을 작성하세요.\n특이사항\n— 능력이나 행동에서 드러나는 특징을 작성하세요.\n한마디\n— “안녕! 오늘은 무슨 일이 있을까?”", "line": "안녕! 오늘은 무슨 일이 있을까?", "image": "", "position": 2}, {"id": "lucivia", "name": "루시비아", "tag": "NO. 004 / UNKNOWN", "summary": "연구팀 / 추가 조사 필요", "symbol": "Ⅳ", "profile": "NO. 004 / UNKNOWN\n루시비아\nTEAM\n연구팀\nTYPE\n미확인\nSTATUS\n조사 중\n성격\n— 상세 정보 미등록.\n서사\n— 캐릭터의 배경과 연구 분야를 작성하세요.\n특이사항\n— 추가 조사 필요.\n한마디\n— “이곳에 캐릭터의 대사를 입력하세요.”", "line": "이곳에 캐릭터의 대사를 입력하세요.", "image": "", "position": 3}];document.querySelector('#characters .cards').addEventListener('click',e=>{const card=e.target.closest('.character');if(!card)return;e.preventDefault();const c=window.arcanaCharacters.find(x=>x.id===card.getAttribute('href').slice(1));if(!c)return;activeCharacter=c;stop();vn.classList.remove('closing','profile-open');document.getElementById('vn-profile').textContent='프로필 보기';document.getElementById('vn-profile').setAttribute('aria-expanded','false');document.getElementById('vn-name').textContent=c.name;const portrait=document.getElementById('vn-portrait');portrait.replaceChildren(card.querySelector('.portrait').firstElementChild.cloneNode(true));const d=document.getElementById('vn-details');d.textContent=c.profile;d.hidden=true;const t=document.getElementById('vn-line');t.textContent='';if(!vn.open)vn.show();let i=0;timer=setInterval(()=>{t.textContent=c.line.slice(0,++i);if(i>=c.line.length){clearInterval(timer);void 0}},55)});const fullProfile=document.getElementById('full-profile');document.getElementById('vn-profile').onclick=()=>{if(!activeCharacter)return;const img=document.getElementById('full-profile-image'),fallback=document.getElementById('full-profile-fallback');const url=activeCharacter.profile_image||'';img.hidden=!url;fallback.hidden=!!url;fallback.textContent=activeCharacter.profile||'프로필 이미지 준비 중';if(url)img.src=url;else img.removeAttribute('src');if(!fullProfile.open)fullProfile.showModal();};document.getElementById('full-profile-close').onclick=()=>fullProfile.close();fullProfile.addEventListener('cancel',e=>e.preventDefault());document.getElementById('vn-close').onclick=dismiss;vn.addEventListener('close',stop);</script><script type="module">
+import { createClient } from 'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/+esm';
+
+function newCode(){return Array.from(crypto.getRandomValues(new Uint8Array(16)),x=>'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-_'[x&63]).join('');}
+const ADMIN_EMAIL = 'admin@arcana.example';
+const SUPABASE_URL = ARCANA_CONFIG.url;
+const SUPABASE_ANON_KEY = ARCANA_CONFIG.key;
+const configured = SUPABASE_URL.startsWith('https://') && !SUPABASE_URL.includes('PASTE_') && !SUPABASE_ANON_KEY.includes('PASTE_');
+const $ = (id) => document.getElementById(id);
+const list = $('notice-list'), status = $('notice-status'), detail = $('notice-detail');
+let supabase = null, currentUser = null, notices = [];
+
+function escapeHTML(value='') {
+  return String(value).replace(/[&<>"']/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
+}
+function dateText(value) {
+  if (!value) return '';
+  return new Intl.DateTimeFormat('ko-KR',{year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date(value));
+}
+function setStatus(message, isError=false) {
+  status.hidden = false; status.textContent = message;
+  status.style.color = isError ? '#a22' : '#777';
+}
+function renderNotices() {
+  $('notice-count').textContent = `${notices.length} RECORD${notices.length===1?'':'S'}`;
+  if (!notices.length) {
+    list.innerHTML = '<div class="notice-status">등록된 공지가 없습니다.</div>';
+    return;
+  }
+  list.before(detail); detail.hidden=true;
+  list.innerHTML = notices.map(n => `
+    <article class="notice-row">
+      
+      <button class="notice-title" data-open="${n.id}" type="button">${n.is_pinned?'<span class="pin">FIXED</span>':''}${escapeHTML(n.title)}</button>
+      
+      ${currentUser ? `<div class="notice-admin-actions"><button type="button" data-edit="${n.id}">수정</button><button type="button" data-delete="${n.id}">삭제</button></div>` : ''}
+    </article>`).join('');
+}
+function showDetail(n) {
+  detail.hidden = false;
+  detail.innerHTML = `<div class="detail-top"><span>${escapeHTML(n.category)}</span><time>${dateText(n.created_at)}</time></div><h3>${escapeHTML(n.title)}</h3><div class="body">${escapeHTML(n.content)}</div><div class="actions"><button class="btn" id="close-detail" type="button">목록으로</button></div>`;
+  $('close-detail').addEventListener('click',()=>{detail.hidden=true;detail.innerHTML='';});
+  
+}
+async function loadNotices() {
+  if (!supabase) {
+    setStatus('공지 관리 연결이 아직 설정되지 않았습니다. index.html의 Supabase 설정값을 입력한 뒤 새로고침해 주세요.', true);
+    $('notice-count').textContent='SETUP REQUIRED';
+    return;
+  }
+  setStatus('공지를 불러오는 중입니다.');
+  const {data,error} = await supabase.from('notices').select('*').order('is_pinned',{ascending:false}).order('created_at',{ascending:false});
+  if (error) { setStatus('공지 불러오기 실패: '+error.message,true); return; }
+  notices = data || [];
+  setStatus(notices.length ? '' : '등록된 공지가 없습니다.');
+  status.hidden = notices.length > 0;
+  renderNotices();
+}
+function resetEditor() {
+  $('notice-id').value=''; $('notice-title').value=''; $('notice-category').value='NOTICE';
+  $('notice-content').value=''; $('notice-pinned').checked=false;
+  $('editor-heading').textContent='새 공지 작성'; $('notice-submit').textContent='공지 등록';
+}
+async function setAdmin(user) {
+  if(user){const {data,error}=await supabase.rpc("is_notice_admin"); if(error || !data) user=null;}
+  currentUser = user; $("cms-panel").hidden=!user; if(document.getElementById("cms-character").options.length)renderCharacters();
+  $('admin-panel').hidden = !user;
+  $('admin-login-open').hidden = !!user;
+  $('admin-state').textContent = user ? `관리자 로그인: ${user.email}` : '관리자 전용 관리 메뉴';
+  renderNotices();
+  $("staff-inbox").hidden=!user; $("inbox-list").replaceChildren(); $("staff-app-nav").hidden=!user;
+}
+if (configured) {
+  supabase = createClient(SUPABASE_URL,SUPABASE_ANON_KEY);
+  const {data:{session}} = await supabase.auth.getSession();
+  await setAdmin(session?.user || null);
+  supabase.auth.onAuthStateChange((_event,session)=>{setTimeout(()=>setAdmin(session?.user || null),0);});
+  await loadNotices();
+  supabase.channel('public-notices-changes').on('postgres_changes',{event:'*',schema:'public',table:'notices'},()=>loadNotices()).subscribe();
+} else {
+  setStatus('Supabase 연결 설정이 필요합니다. 아래의 설치 안내에 따라 프로젝트 URL과 공개 키를 입력하세요.',true);
+  $('notice-count').textContent='NOT CONNECTED';
+}
+$('notice-list').addEventListener('click', async (event) => {
+  const open = event.target.closest('[data-open]');
+  const edit = event.target.closest('[data-edit]');
+  const del = event.target.closest('[data-delete]');
+  if (open) { const n=notices.find(x=>String(x.id)===open.dataset.open); if(n){const row=open.closest("article");if(!detail.hidden && detail.dataset.id===String(n.id)){detail.hidden=true;}else{row.after(detail);detail.dataset.id=String(n.id);showDetail(n);}} }
+  if (edit) {
+    const n=notices.find(x=>String(x.id)===edit.dataset.edit); if(!n) return;
+    $('notice-id').value=n.id; $('notice-title').value=n.title; $('notice-category').value=n.category;
+    $('notice-content').value=n.content; $('notice-pinned').checked=!!n.is_pinned;
+    $('editor-heading').textContent='공지 수정'; $('notice-submit').textContent='변경사항 저장';
+    $('admin-panel').scrollIntoView({behavior:'smooth'});
+  }
+  if (del && confirm('이 공지를 삭제할까요? 삭제 후에는 복구할 수 없습니다.')) {
+    const {error,data}=await supabase.from('notices').delete().eq('id',del.dataset.delete).select('id');
+    if(error || !data?.length) alert('삭제 실패: '+(error?.message || '권한 또는 기록 확인 필요')); else {detail.hidden=true;await loadNotices();}
+  }
+});
+$('admin-login-open').addEventListener('click',()=>{$('login-layer').hidden=false;$('login-error').textContent='';});
+$('login-close').addEventListener('click',()=>{$('login-layer').hidden=true;});
+$('login-layer').addEventListener('click',e=>{if(e.target===$('login-layer')) $('login-layer').hidden=true;});
+$('login-form').addEventListener('submit',async e=>{
+  e.preventDefault(); if(!supabase){$('login-error').textContent='Supabase 설정이 먼저 필요합니다.';return;}
+  const {data,error}=await supabase.auth.signInWithPassword({email:ADMIN_EMAIL,password:$('admin-password').value});
+  if(error){$('login-error').textContent='로그인 실패: 비밀번호를 확인하세요.';return;}
+  const {data:admin,error:adminError}=await supabase.from('notice_admins').select('user_id').eq('user_id',data.user.id).maybeSingle();
+  if(adminError || !admin){await supabase.auth.signOut();$('login-error').textContent='이 계정은 공지 관리자 권한이 없습니다.';return;}
+  $('login-layer').hidden=true; $('login-form').reset(); await loadNotices();
+});
+$('admin-logout').addEventListener('click',async()=>{if(supabase) await supabase.auth.signOut();resetEditor();});
+$('notice-cancel').addEventListener('click',resetEditor);
+$('notice-form').addEventListener('submit',async e=>{
+  e.preventDefault(); if(!currentUser){alert('관리자 로그인이 필요합니다.');return;}
+  const id=$('notice-id').value;
+  const payload={title:$('notice-title').value.trim(),category:$('notice-category').value,content:$('notice-content').value.trim(),is_pinned:$('notice-pinned').checked};
+  if(!payload.title || !payload.content){alert('제목과 내용을 입력해 주세요.');return;}
+  const result=id ? await supabase.from('notices').update(payload).eq('id',id).select('id') : await supabase.from('notices').insert(payload).select('id');
+  if(result.error || !result.data?.length){alert('저장 실패: '+(result.error?.message || '권한 또는 기록 확인 필요'));return;}
+  resetEditor(); await loadNotices(); alert(id?'공지를 수정했습니다.':'공지를 등록했습니다.');
+});
+
+$('admin-nav').onclick=()=>{if(!currentUser) $('admin-login-open').click();};
+async function readPhoto(file){if(!file)return '';if(file.size>1048576||!['image/png','image/jpeg','image/webp','image/gif'].includes(file.type))throw Error('이미지 형식 또는 1MB 제한 확인');return await new Promise((resolve,reject)=>{const r=new FileReader();r.onload=()=>resolve(r.result);r.onerror=reject;r.readAsDataURL(file);});}
+$('contact-form').onsubmit=async e=>{e.preventDefault();if(!supabase){$('contact-status').textContent='연결 설정이 필요합니다.';return;}const button=e.submitter;button.disabled=true;try{const code=newCode();const {error}=await supabase.rpc('submit_inquiry_photo',{p_code:code,p_name:$('contact-name').value,p_title:$('contact-title').value,p_body:$('contact-body').value,p_image:await readPhoto($('contact-image').files[0])});if(error)throw error;$('receipt-code').value=code;$('receipt').hidden=false;$('contact-status').textContent='문의가 접수되었습니다.';e.target.reset();}catch(err){$('contact-status').textContent='접수 실패: '+err.message;}finally{button.disabled=false;}};
+$('lookup-form').onsubmit=async e=>{e.preventDefault();const out=$('lookup-result');out.hidden=false;if(!supabase){out.textContent='연결 설정이 필요합니다.';return;}const {data,error}=await supabase.rpc('lookup_inquiry',{p_code:$('lookup-code').value.trim()});out.textContent=error?'조회 실패':!data?.length?'일치하는 문의가 없습니다.':data[0].title+'\n\n'+data[0].body+'\n\n관리진 답변: '+(data[0].reply||'답변 대기 중');};
+async function loadInbox(){const out=$('inbox-list');if(!currentUser)return;const {data,error}=await supabase.from('inquiries').select('id,name,title,body,reply,created_at').order('created_at',{ascending:false});if(!currentUser)return;out.replaceChildren();if(error){out.textContent='문의 조회 실패';return;}if(!data.length)out.textContent='접수된 문의가 없습니다.';for(const n of data){const box=document.createElement('div');box.className='ticket';const text=document.createElement('p');text.textContent=n.name+' / '+n.title+'\n'+n.body;const form=document.createElement('form');const input=document.createElement('textarea');input.value=n.reply||'';input.required=true;input.maxLength=10000;const btn=document.createElement('button');btn.className='btn dark';btn.textContent='답변 저장';form.append(input,btn);form.onsubmit=async e=>{e.preventDefault();const {data,error}=await supabase.from('inquiries').update({reply:input.value}).eq('id',n.id).select('id');alert(error||!data?.length?'저장 실패':'답변을 저장했습니다.');};box.append(text,form);out.append(box);}}
+$('refresh-inbox').onclick=loadInbox;
+
+const fieldDefaults={"text_0": "THE UNWRITTEN WORLD", "text_1": "HOME", "text_2": "NOTICE", "text_3": "CHARACTER", "text_4": "STORY", "text_5": "ARCHIVE", "text_6": "MESSAGE", "text_7": "CONTACT", "text_8": "ADMIN", "text_9": "A FANTASY / MAGIC / ABILITY COMMUNITY", "text_10": "THE WORLD\nPROJECT\nMARS.", "text_11": "지구에서 살아남는 것이 아니라, 지구를 버리는 것이 인류의 마지막 희망이란", "text_12": "인물 기록 열람", "text_13": "참여 안내 보기", "text_14": "ARCANA / ANOMALOUS RECORDS", "text_15": "01 / NOTICE & ANNOUNCEMENT", "text_16": "Notice.", "text_17": "ARCANA 커뮤니티의 공식 안내와 소식을 확인할 수 있습니다. 공지는 모든 방문자에게 공개됩니다.", "text_18": "LATEST / ANNOUNCEMENTS", "text_19": "전체 공지", "text_20": "LOADING...", "text_21": "02 / CHARACTER DATABASE", "text_22": "Character.", "text_23": "해당 캐릭터는 관리진캐릭터_ 캐릭터 카드를 누르면 캐릭터 대화와 개별 프로필이 나타납니다.", "text_24": "INDEX / 001—004", "text_25": "등록 인물", "text_26": "PERSONAL RECORDS", "text_27": "03 / WORLD & NARRATIVE", "text_28": "Story.", "text_29": "지구를 버린자", "text_30": "WORLD SETTING", "text_31": "세계관 개요", "text_32": "THE WORLD PROJECT : MARS", "text_33": "어느날, 전 세계에서 원인을 알 수 없는 괴현상이 발생했다. \n 하늘에 정체불명의 균열이 생기고, 지표면 곳곳에서 검은 안개가 퍼져나왔다. \n 그날 이후 일부 인간과 동물, 식물은 기존의 생물학적 형태를 벗어나기 시작했다.\n 사람들은 그들을 [세계인] 이라 부르기 시작했다 \n\n세게인이 출현한 지역에서는 중력, 온도, 식생 그리고 시간의 흐름까지 이상해지는 현상이 발생했고, 도시들은 빠르게 붕괴했다. \n 정부와 군대가 무너진 뒤 살아남은 인류는 마지막으로 하나 계획을 세운다. \n 화성 이주 프로젝트 __ PROJECT: MARS \n 지구를 되살리는 것은 불가능하다. 그렇다면 \n 인류가 지구를 떠나면 된다. 문제는 화성에는 인간이 숨 쉴 수 있는 대기가 없다는 것. \n 따라서 연구소는 세계인에게서 발견되는 특수한 생체물질을 이용해 [인공호흡제]를 개발하기 시작한다. ", "text_34": "화성 이주 프로젝트", "text_35": "인간의 마지막 구원이자 성공한다면 인간은 산소통없이 화성에서 생활할 수 있다. 실패한다면...", "text_36": "CHRONICLE", "text_37": "주요 사건 기록", "text_38": "THE TIMELINE", "text_39": "UNKNOWN / 과거", "text_40": "최초의 균열", "text_41": "세계 곳곳에서 설명할 수 없는 괴현상이 보고되기 시작했다.", "text_42": "YEAR 01", "text_43": "정부와 세계인", "text_44": "정부와 군대가 마지막 인류를 위한 계획", "text_45": "YEAR 12 / 현재", "text_46": "PROJECT: MMANS", "text_47": "인간호흡제 발명", "text_48": "04 / CLASSIFIED ARCHIVE", "text_49": "Archive.", "text_50": "세계관의 세부 설정, 능력 분류, 조직, 유물, 비공개 정보 등 본문 서사에 모두 담기 어려운 자료를 보관합니다.", "text_51": "FILE CABINET", "text_52": "자료 분류", "text_53": "REFERENCE & CLASSIFIED", "text_54": "FILE 001 / SYSTEM", "text_55": "마법 및 이능 분류", "text_56": "힘의 발현 방식, 등급, 사용 조건과 대가에 관한 기록.", "text_57": "FILE 002 / ORGANIZATION", "text_58": "조직 및 세력", "text_59": "세계에 존재하는 기관, 집단, 비밀 결사에 관한 정보.", "text_60": "FILE 003 / ARTIFACT", "text_61": "유물 및 금기", "text_62": "특수한 힘을 지닌 물건과 접근이 제한된 지식.", "text_63": "FILE 004 / INCIDENT", "text_64": "특이사항 및 사건 보고", "text_65": "일반적인 규칙으로 설명할 수 없는 현상과 예외 기록.", "text_66": "FILE 005 / RELATION", "text_67": "관계 및 연결 기록", "text_68": "인물 간 관계, 소속, 갈등 및 협력 관계 정리.", "text_69": "FILE 006 / SECRET", "text_70": "열람 제한 문서", "text_71": "서사 진행에 따라 공개할 수 있는 비밀 설정과 복선.", "text_72": "05 / VOICE & MESSAGE", "text_73": "Message.", "text_74": "인물들의 짧은 독백과 대사, 기억에 남는 문장을 모아 둔 공간입니다.", "text_75": "SELECTED QUOTES", "text_76": "기록된 한마디", "text_77": "WORDS FROM THE CHARACTERS", "text_78": "001 / SEIRA", "text_79": "“아직 밝혀지지 않은 기록이 많아.”", "text_80": "세이라 · 현장팀", "text_81": "002 / AZRAEL", "text_82": "“...”", "text_83": "Azrael · 무소속", "text_84": "003 / JUNG AJIN", "text_85": "“안녕! 오늘은 무슨 일이 있을까?”", "text_86": "정아진 · 현장팀", "text_87": "COMMUNITY QUOTE", "text_88": "“목숨을 걸고 연구해보죠.”", "text_89": "— 이름 미상의 기록자", "text_90": "06 / PRIVATE CONTACT", "text_91": "Contact.", "text_92": "문의는 작성자와 관리진만 열람할 수 있습니다.", "text_93": "ARCANA. / FANTASY COMMUNITY", "text_94": "EVERY POWER HAS ITS PRICE.", "text_95": "© 2026"}, fieldLabels={"text_0": "header / THE UNWRITTEN WORLD", "text_1": "header / HOME", "text_2": "header / NOTICE", "text_3": "header / CHARACTER", "text_4": "header / STORY", "text_5": "header / ARCHIVE", "text_6": "header / MESSAGE", "text_7": "header / CONTACT", "text_8": "header / ADMIN", "text_9": "home / A FANTASY / MAGIC / ABILITY COMMUNITY", "text_10": "home / THE WORLD\nPROJECT\nMARS.", "text_11": "home / 지구에서 살아남는 것이 아니라, 지구를 버리는 것이 인류의 마지막 희망이란", "text_12": "home / 인물 기록 열람", "text_13": "home / 참여 안내 보기", "text_14": "home / ARCANA / ANOMALOUS RECORDS", "text_15": "div / 01 / NOTICE & ANNOUNCEMENT", "text_16": "div / Notice.", "text_17": "div / ARCANA 커뮤니티의 공식 안내와 소식을 확인할 수 있습니다. 공지는 모든 방문자에게 공개됩니다.", "text_18": "div / LATEST / ANNOUNCEMENTS", "text_19": "div / 전체 공지", "text_20": "div / LOADING...", "text_21": "div / 02 / CHARACTER DATABASE", "text_22": "div / Character.", "text_23": "div / 해당 캐릭터는 관리진캐릭터_ 캐릭터 카드를 누르면 캐릭터 대화와 개별 프로필이 나타납니다.", "text_24": "div / INDEX / 001—004", "text_25": "div / 등록 인물", "text_26": "div / PERSONAL RECORDS", "text_27": "story / 03 / WORLD & NARRATIVE", "text_28": "story / Story.", "text_29": "story / 지구를 버린자", "text_30": "story / WORLD SETTING", "text_31": "story / 세계관 개요", "text_32": "story / THE WORLD PROJECT : MARS", "text_33": "story / 어느날, 전 세계에서 원인을 알 수 없는 괴현상이 발생했다. \n 하늘에 정체불명의 균열이 생기고, ", "text_34": "story / 화성 이주 프로젝트", "text_35": "story / 인간의 마지막 구원이자 성공한다면 인간은 산소통없이 화성에서 생활할 수 있다. 실패한다면...", "text_36": "story / CHRONICLE", "text_37": "story / 주요 사건 기록", "text_38": "story / THE TIMELINE", "text_39": "story / UNKNOWN / 과거", "text_40": "story / 최초의 균열", "text_41": "story / 세계 곳곳에서 설명할 수 없는 괴현상이 보고되기 시작했다.", "text_42": "story / YEAR 01", "text_43": "story / 정부와 세계인", "text_44": "story / 정부와 군대가 마지막 인류를 위한 계획", "text_45": "story / YEAR 12 / 현재", "text_46": "story / PROJECT: MMANS", "text_47": "story / 인간호흡제 발명", "text_48": "archive / 04 / CLASSIFIED ARCHIVE", "text_49": "archive / Archive.", "text_50": "archive / 세계관의 세부 설정, 능력 분류, 조직, 유물, 비공개 정보 등 본문 서사에 모두 담기 어려운 자료", "text_51": "archive / FILE CABINET", "text_52": "archive / 자료 분류", "text_53": "archive / REFERENCE & CLASSIFIED", "text_54": "archive / FILE 001 / SYSTEM", "text_55": "archive / 마법 및 이능 분류", "text_56": "archive / 힘의 발현 방식, 등급, 사용 조건과 대가에 관한 기록.", "text_57": "archive / FILE 002 / ORGANIZATION", "text_58": "archive / 조직 및 세력", "text_59": "archive / 세계에 존재하는 기관, 집단, 비밀 결사에 관한 정보.", "text_60": "archive / FILE 003 / ARTIFACT", "text_61": "archive / 유물 및 금기", "text_62": "archive / 특수한 힘을 지닌 물건과 접근이 제한된 지식.", "text_63": "archive / FILE 004 / INCIDENT", "text_64": "archive / 특이사항 및 사건 보고", "text_65": "archive / 일반적인 규칙으로 설명할 수 없는 현상과 예외 기록.", "text_66": "archive / FILE 005 / RELATION", "text_67": "archive / 관계 및 연결 기록", "text_68": "archive / 인물 간 관계, 소속, 갈등 및 협력 관계 정리.", "text_69": "archive / FILE 006 / SECRET", "text_70": "archive / 열람 제한 문서", "text_71": "archive / 서사 진행에 따라 공개할 수 있는 비밀 설정과 복선.", "text_72": "message / 05 / VOICE & MESSAGE", "text_73": "message / Message.", "text_74": "message / 인물들의 짧은 독백과 대사, 기억에 남는 문장을 모아 둔 공간입니다.", "text_75": "message / SELECTED QUOTES", "text_76": "message / 기록된 한마디", "text_77": "message / WORDS FROM THE CHARACTERS", "text_78": "message / 001 / SEIRA", "text_79": "message / “아직 밝혀지지 않은 기록이 많아.”", "text_80": "message / 세이라 · 현장팀", "text_81": "message / 002 / AZRAEL", "text_82": "message / “...”", "text_83": "message / Azrael · 무소속", "text_84": "message / 003 / JUNG AJIN", "text_85": "message / “안녕! 오늘은 무슨 일이 있을까?”", "text_86": "message / 정아진 · 현장팀", "text_87": "message / COMMUNITY QUOTE", "text_88": "message / “목숨을 걸고 연구해보죠.”", "text_89": "message / — 이름 미상의 기록자", "text_90": "div / 06 / PRIVATE CONTACT", "text_91": "div / Contact.", "text_92": "div / 문의는 작성자와 관리진만 열람할 수 있습니다.", "text_93": "footer / ARCANA. / FANTASY COMMUNITY", "text_94": "footer / EVERY POWER HAS ITS PRICE.", "text_95": "footer / © 2026"}; let content={...fieldDefaults};
+function cmsStatus(t){$('cms-status').textContent=t;}
+function renderCharacters(){const cards=document.querySelector('#characters .cards');cards.replaceChildren();for(const c of window.arcanaCharacters){const a=document.createElement('a');a.className='character';a.href='#'+c.id;const p=document.createElement('div');p.className='portrait';let pic=document.createElement('span');pic.textContent=c.symbol;if(/^(https:\/\/|data:image\/(png|jpeg|webp|gif);base64,)/i.test(c.image)){pic=document.createElement('img');pic.src=c.image;pic.alt=c.name;}p.append(pic);const info=document.createElement('div');info.className='char-info';for(const [tag,value] of [['small',c.tag],['h3',c.name],['p',c.summary]]){const el=document.createElement(tag);el.textContent=value;info.append(el);}a.append(p,info);if(currentUser){const holder=document.createElement('div');const edit=document.createElement('button');edit.type='button';edit.className='character-edit-link';edit.textContent='프로필 수정';edit.onclick=()=>{$('cms-character').value=c.id;editCharacter();$('cms-panel').scrollIntoView({behavior:'smooth'});};holder.append(a,edit);cards.append(holder);}else cards.append(a);}const sel=$('cms-character'), old=sel.value;sel.replaceChildren(new Option('새 캐릭터 추가',''));for(const c of window.arcanaCharacters)sel.add(new Option(c.name,c.id));sel.value=old;}
+$('cms-new').onclick=()=>{$('cms-character').value='';editCharacter();};
+function editCharacter(){releasePreview();const c=window.arcanaCharacters.find(x=>x.id===$('cms-character').value)||{};const f=$('cms-char-form');for(const k of ['name','tag','summary','symbol','profile','line','image','profile_image','position'])f.elements[k].value=c[k]??(k==='position'?window.arcanaCharacters.length:'');$('cms-image').value='';$('cms-profile-image').value='';$('cms-delete').disabled=!c.id;refreshPreview(c.image||'');}
+let previewObjectUrl='';function refreshPreview(url){const p=$('cms-preview');p.hidden=!/^(https:\/\/|data:image\/(png|jpeg|webp|gif);base64,|blob:)/i.test(url);if(p.hidden)p.removeAttribute('src');else p.src=url;}function releasePreview(){if(previewObjectUrl)URL.revokeObjectURL(previewObjectUrl);previewObjectUrl='';}$('cms-image').onchange=()=>{releasePreview();const file=$('cms-image').files[0];if(file){previewObjectUrl=URL.createObjectURL(file);refreshPreview(previewObjectUrl);}else refreshPreview($('cms-char-form').elements.image.value);};$('cms-clear-image').onclick=()=>{releasePreview();$('cms-image').value='';$('cms-char-form').elements.image.value='';refreshPreview('');};$('cms-char-form').elements.image.oninput=e=>refreshPreview(e.target.value);
+async function loadCMS(){if(!supabase)return;const [a,b]=await Promise.all([supabase.from('arcana_characters').select('*').order('position').order('id'),supabase.from('arcana_text').select('*')]);if(a.error||b.error){cmsStatus('CMS 연결 실패: '+(a.error||b.error).message);return;}window.arcanaCharacters=a.data;renderCharacters();content={...fieldDefaults};for(const r of b.data)content[r.key]=r.value;for(const el of document.querySelectorAll('[data-cms]')){if(el.closest('nav'))continue;const k=el.dataset.cms;if(content[k]!==fieldDefaults[k])el.textContent=content[k];} }
+for(const [k,v] of Object.entries(fieldLabels))if(document.querySelector('[data-cms="'+k+'"]:not(nav a)'))$('cms-field').add(new Option(v,k));$('cms-field').onchange=()=>{$('cms-value').value=content[$('cms-field').value]??'';};$('cms-field').onchange();$('cms-character').onchange=editCharacter;renderCharacters();editCharacter();
+$('cms-clear-profile').onclick=()=>{$('cms-profile-image').value='';$('cms-char-form').elements.profile_image.value='';};
+$('cms-char-form').onsubmit=async e=>{e.preventDefault();if(!currentUser)return;const f=e.target;const c={id:$('cms-character').value||crypto.randomUUID()};for(const k of ['name','tag','summary','symbol','profile','line','image','profile_image','position'])c[k]=f.elements[k].value;c.position=Number(c.position);const file=$('cms-image').files[0];try{if(file){if(file.size>5242880||!['image/png','image/jpeg','image/webp','image/gif'].includes(file.type))throw Error('이미지 형식 또는 용량 확인');const path=crypto.randomUUID()+'.'+({'image/png':'png','image/jpeg':'jpg','image/webp':'webp','image/gif':'gif'}[file.type]);const r=await supabase.storage.from('arcana-images').upload(path,file,{contentType:file.type});if(r.error)throw r.error;c.image=supabase.storage.from('arcana-images').getPublicUrl(path).data.publicUrl;}if(c.image&&!/^(https:\/\/|data:image\/(png|jpeg|webp|gif);base64,)/i.test(c.image))throw Error('HTTPS 이미지 URL만 허용');const pf=$('cms-profile-image').files[0];if(pf){const ext={'image/png':'png','image/jpeg':'jpg','image/webp':'webp','image/gif':'gif'}[pf.type];if(!ext||pf.size>5242880)throw Error('프로필 이미지 형식 또는 용량 확인');const path=crypto.randomUUID()+'.'+ext;const upload=await supabase.storage.from('arcana-images').upload(path,pf,{contentType:pf.type});if(upload.error)throw upload.error;c.profile_image=supabase.storage.from('arcana-images').getPublicUrl(path).data.publicUrl;}if(c.profile_image&&!/^https:\/\//i.test(c.profile_image))throw Error('프로필 이미지 HTTPS URL만 허용');const r=await supabase.from('arcana_characters').upsert(c).select('id');if(r.error||!r.data.length)throw r.error||Error('권한 없음');await loadCMS();$('cms-character').value=c.id;editCharacter();cmsStatus('캐릭터 저장 완료');}catch(err){cmsStatus(err.message);}};
+$('cms-delete').onclick=async()=>{const id=$('cms-character').value;if(!currentUser||!id||!confirm('캐릭터를 삭제할까요?'))return;const r=await supabase.from('arcana_characters').delete().eq('id',id).select('id');if(r.error||!r.data.length){cmsStatus('삭제 실패');return;}await supabase.from('arcana_entries').delete().eq('kind','relation').or('a.eq.'+id+',b.eq.'+id);await loadCMS();await loadExtras();editCharacter();cmsStatus('삭제 완료');};
+$('cms-text-form').onsubmit=async e=>{e.preventDefault();if(!currentUser)return;const r=await supabase.from('arcana_text').upsert({key:$('cms-field').value,value:$('cms-value').value}).select('key');if(r.error||!r.data.length){cmsStatus('저장 실패');return;}await loadCMS();cmsStatus('글 저장 완료');};
+if(supabase){await loadCMS();editCharacter();$('cms-field').onchange();supabase.channel('arcana-cms').on('postgres_changes',{event:'*',schema:'public',table:'arcana_characters'},loadCMS).on('postgres_changes',{event:'*',schema:'public',table:'arcana_text'},loadCMS).subscribe();}
+
+
+const extraEl=(tag,text)=>{const e=document.createElement(tag);e.textContent=text;return e};
+const app=$('application-content');app.innerHTML=`<form class="extra-form" id="app-form"><label>닉네임<input name="nickname" required maxlength="80"></label><label>캐릭터 이름<input name="name" required maxlength="100"></label><label>설정 및 프로필<textarea name="profile" required maxlength="10000" rows="7"></textarea></label><label>이미지 업로드 (최대 1MB)<input name="image" type="file" accept="image/png,image/jpeg,image/webp,image/gif"></label><label>기존 제출 코드 (수정할 때만)<input name="existing" autocomplete="off"></label><button class="btn dark">신청 제출</button></form><p id="app-receipt" style="overflow-wrap:anywhere"></p><form class="extra-form" id="app-lookup"><label>개인 조회 코드<input name="code" required></label><button class="btn">심사 결과 조회</button></form><div id="app-result"></div><div id="app-staff" hidden style="display:none"></div>`;
+function fail(e){alert(e?.message||'데이터베이스 연결이 필요합니다.');}
+$('app-form').onsubmit=async e=>{e.preventDefault();if(!supabase)return fail();const f=new FormData(e.target),existing=f.get('existing').trim(),code=existing||newCode(),file=f.get('image');let image='';const button=e.submitter;button.disabled=true;try{if(file.size){if(file.size>1048576||!['image/png','image/jpeg','image/webp','image/gif'].includes(file.type))throw Error('이미지 형식 또는 1MB 제한 확인');image=await new Promise((resolve,reject)=>{const r=new FileReader();r.onload=()=>resolve(r.result);r.onerror=reject;r.readAsDataURL(file);});}const r=await supabase.rpc('save_application_v2',{p_code:code,p_nickname:f.get('nickname'),p_name:f.get('name'),p_profile:f.get('profile'),p_image:image,p_edit:!!existing});if(r.error)throw r.error;$('app-receipt').textContent='제출 코드 (보관 필수): '+code;e.target.reset();}catch(err){fail(err);}finally{button.disabled=false;}};
+$('app-lookup').onsubmit=async e=>{e.preventDefault();if(!supabase)return fail();const r=await supabase.rpc('lookup_application',{p_code:new FormData(e.target).get('code').trim()});if(r.error)return fail(r.error);$('app-result').textContent=r.data.length? r.data[0].name+' / '+r.data[0].status+' / '+(r.data[0].reply||'답변 대기'):'조회 결과 없음';};
+async function loadApplications(){ $('staff-app-nav').hidden=!currentUser; }
+function charName(id){return window.arcanaCharacters.find(c=>c.id===id)?.name||id;}
+function drawNetwork(root,rows){const cs=window.arcanaCharacters,ns='http://www.w3.org/2000/svg',svg=document.createElementNS(ns,'svg'),size=Math.max(620,cs.length*48),center=size/2,radius=size/2-90;svg.setAttribute('viewBox',`0 0 ${size} ${size}`);svg.classList.add('network');const pts=new Map();function el(tag,attrs,text,parent=svg){const n=document.createElementNS(ns,tag);for(const [k,v] of Object.entries(attrs))n.setAttribute(k,v);if(text)n.textContent=text;parent.append(n);return n;}cs.forEach((c,i)=>{const a=2*Math.PI*i/Math.max(cs.length,1)-Math.PI/2;pts.set(c.id,cs.length===1?[center,center]:[center+radius*Math.cos(a),center+radius*Math.sin(a)]);});const colors={'친구관계':'#a8d6f2','연인관계':'#f3b8ce','혐오관계':'#171717','유일관계':'#a3a3a3'};const pairs=new Map();for(const r of rows){const a=pts.get(r.a),b=pts.get(r.b);if(!a||!b||r.a===r.b)continue;const key=[r.a,r.b].sort().join('|'),i=pairs.get(key)||0;pairs.set(key,i+1);const dx=b[0]-a[0],dy=b[1]-a[1],d=Math.hypot(dx,dy),ux=dx/d,uy=dy/d,offset=i*24;const x1=a[0]+ux*43,y1=a[1]+uy*43,x2=b[0]-ux*43,y2=b[1]-uy*43;const path=el('path',{d:`M ${x1} ${y1} Q ${(x1+x2)/2-uy*offset} ${(y1+y2)/2+ux*offset} ${x2} ${y2}`,fill:'none',stroke:colors[r.c]||'#aaa','stroke-width':3,'stroke-linecap':'round'});el('title',{},charName(r.a)+' — '+r.c+' — '+charName(r.b),path);}for(const c of cs){const [x,y]=pts.get(c.id);el('circle',{cx:x,cy:y,r:39,fill:'#fff',stroke:'#ddd','stroke-width':2});if(/^(https:\/\/|data:image\/(png|jpeg|webp|gif);base64,)/i.test(c.image||'')){const clip=el('clipPath',{id:'node-'+c.id});el('circle',{cx:x,cy:y,r:35},null,clip);el('image',{x:x-35,y:y-35,width:70,height:70,href:c.image,'clip-path':'url(#node-'+c.id+')',preserveAspectRatio:'xMidYMid slice'});}else el('text',{x,y:y+9,'text-anchor':'middle','font-size':25,fill:'#555'},c.symbol||'✳');el('rect',{x:x-60,y:y+43,width:120,height:24,rx:5,fill:'#fff'});el('text',{x,y:y+59,'text-anchor':'middle','font-size':13,fill:'#222'},c.name.length>15?c.name.slice(0,15)+'…':c.name);}root.append(svg);const legend=document.createElement('div');legend.className='network-legend';for(const [name,color] of Object.entries(colors)){const item=document.createElement('span'),sw=document.createElement('i');sw.style.background=color;item.append(sw,document.createTextNode(name));legend.append(item);}root.append(legend);}
+const configs={relation:['관계 시작 인물','관계 대상 인물','관계 설명'],schedule:['날짜 (YYYY-MM-DD)','일정 제목','일정 내용']};
+async function loadExtras(){for(const [kind,labels] of Object.entries(configs)){const root=$(kind+'-content');root.replaceChildren();let rows=[];if(supabase){const r=await supabase.from('arcana_entries').select('*').eq('kind',kind).order('a');if(r.error){root.textContent=r.error.message;continue;}rows=r.data;}if(kind==='relation')drawNetwork(root,rows);if(!rows.length)root.append(extraEl('p','등록된 기록이 없습니다.'));let form;function edit(row={}){for(const k of ['id','a','b','c'])form.elements[k].value=row[k]||'';}for(const row of rows){const card=document.createElement('div');card.className='extra-card';if(kind==='relation'){const line=document.createElement('div');line.className='relation-line';line.append(extraEl('b',charName(row.a)),extraEl('span',row.c),extraEl('b',charName(row.b)));card.append(line);}else card.append(extraEl('small',row.a),extraEl('h3',row.b),extraEl('p',row.c));if(currentUser){const b=extraEl('button','수정');b.className='btn';b.onclick=()=>edit(row);const d=extraEl('button','삭제');d.className='btn';d.onclick=async()=>{if(confirm('삭제할까요?')){const r=await supabase.from('arcana_entries').delete().eq('id',row.id);if(r.error)return fail(r.error);loadExtras();}};card.append(b,d);}root.append(card);}if(currentUser){form=document.createElement('form');form.className='extra-form';form.innerHTML='<input name="id" type="hidden">'+labels.map((l,i)=>kind==='relation'?`<label>${l}<select name="${['a','b','c'][i]}" required></select></label>`:`<label>${l}<input name="${['a','b','c'][i]}" ${i===0?'type="date"':''} required></label>`).join('')+'<button class="btn dark">저장</button><button type="reset" class="btn">새 기록</button>';if(kind==='relation'){for(const k of ['a','b'])for(const c of window.arcanaCharacters)form.elements[k].add(new Option(c.name,c.id));for(const t of ['친구관계','연인관계','혐오관계','유일관계'])form.elements.c.add(new Option(t,t));}form.onsubmit=async e=>{e.preventDefault();const f=new FormData(form),row={kind,a:f.get('a'),b:f.get('b'),c:f.get('c')};if(kind==='relation'&&row.a===row.b)return alert('서로 다른 인물을 선택하세요.');if(f.get('id'))row.id=Number(f.get('id'));const r=await supabase.from('arcana_entries').upsert(row);if(r.error)return fail(r.error);loadExtras();};root.append(form);}}}
+for(const el of document.querySelectorAll('[data-extra]')){const k=el.dataset.extra;el.dataset.cms=k;fieldDefaults[k]=el.textContent;content[k]=el.textContent;$('cms-field').add(new Option(el.textContent,k));}
+if(supabase){await loadCMS();await loadExtras();await loadApplications();supabase.auth.onAuthStateChange(()=>setTimeout(async()=>{await loadExtras();await loadApplications();},700));supabase.channel('extra-public').on('postgres_changes',{event:'*',schema:'public',table:'arcana_entries'},loadExtras).subscribe();}else await loadExtras();
+
+</script></body>
+</html>
